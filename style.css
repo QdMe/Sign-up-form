@@ -1,0 +1,42 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+} /* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
+}
+
+@font-face {
+  font-family: inter;
+  src: url(/assets/fonts/Inter-VariableFont_opsz\,wght.ttf);
+}
+
+html {
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  font-size: clamp(1rem, 0.75rem + 1.5vw, 2rem);
+  line-height: calc(1ex / 0.32);
+}
+body {
+  line-height: 1.65;
+}
+/* presets */
+p {
+  max-inline-size: 66ch;
+}
+
+/* To make form elements consistent*/
+button,
+input,
+select,
+textarea {
+  /* Some inherit and some don't so we do this to make sure */
+  font-family: inherit;
+  font-size: 100%;
+
+  /* To make the size consistent*/
+  width: 150px;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
