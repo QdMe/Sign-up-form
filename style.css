@@ -40,3 +40,18 @@ textarea {
   margin: 0;
   box-sizing: border-box;
 }
+/* //////////main styling////////////// */
+body {
+  display: flex;
+}
+.background {
+  width: 35vw;
+  height: 100vh;
+  background: url(/assets/images/background.avif);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.right-side {
+  background-color: oklch(92.8% 0.006 264.531);
+}
