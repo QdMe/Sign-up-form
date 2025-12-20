@@ -43,15 +43,37 @@ textarea {
 /* //////////main styling////////////// */
 body {
   display: flex;
+  background-color: oklch(92.8% 0.006 264.531);
 }
-.background {
-  width: 35vw;
+.left-side {
   height: 100vh;
   background: url(/assets/images/background.avif);
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
 }
-.right-side {
-  background-color: oklch(92.8% 0.006 264.531);
+.left-side,
+.logo {
+  width: 30vw;
+}
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  height: 5rem;
+  background-color: rgba(0, 0, 0, 0.651);
+  position: relative;
+  top: 220px;
+  padding: 0.5em;
+}
+.logo-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+}
+.logo-img {
+  width: 4rem;
+  height: 4rem;
+  background: url(/assets/images/logo.png) center/contain no-repeat;
 }
