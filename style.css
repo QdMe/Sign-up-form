@@ -9,11 +9,11 @@
 
 @font-face {
   font-family: inter;
-  src: url(/assets/fonts/Inter-VariableFont_opsz\,wght.ttf);
+  src: url(/assets/fonts/Inter-Regular.woff2);
 }
 @font-face {
   font-family: norse-bold;
-  src: url(/assets/fonts/Norsebold.otf);
+  src: url(/assets/fonts/Norse-Bold.woff2);
 }
 
 html {
@@ -50,7 +50,7 @@ body {
 }
 /* left side styling */
 .left-side {
-  background: url(/assets/images/background.avif);
+  background: url(/assets/images/background.png);
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
